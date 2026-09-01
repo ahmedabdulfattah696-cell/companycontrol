@@ -1,0 +1,59 @@
+name: company_control
+description: نظام إدارة الأقسام ومواقع العمل للشركة بتقنية Offline-First
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase Packages (الربط السحابي)
+  firebase_core: ^4.7.0
+  cloud_firestore: ^6.2.0
+  google_maps_flutter: ^2.16.0
+
+  # Local Database (قاعدة البيانات المحلية)
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+
+  # Clean Architecture & State Management (البنية النظيفة)
+  dartz: ^0.10.1
+  get_it: ^7.6.4
+  equatable: ^2.0.8
+
+  # Sync & Networking (المزامنة والشبكة)
+  connectivity_plus: ^5.0.1
+  dio: ^5.4.0
+
+  # UI Fonts & Icons (الخطوط والأيقونات)
+  google_fonts: ^6.1.0
+  cupertino_icons: ^1.0.6
+  flutter_bloc: ^9.1.1
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  image_picker: ^1.2.2
+  firebase_storage: ^13.5.0
+  http: ^1.6.0
+  shared_preferences: ^2.5.5
+  sqflite_common_ffi: ^2.4.0+3
+  firebase_auth: ^6.6.0
+  file_picker: ^12.0.0
+  excel: ^4.0.6
+  url_launcher: ^6.3.2
+  flutter_dotenv: ^6.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - .env

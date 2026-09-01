@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "188125554365",
+    "project_id": "kh-concept",
+    "storage_bucket": "kh-concept.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188125554365:android:311843de309b0ea010b9d4",
+        "android_client_info": {
+          "package_name": "com.companycontrol.companycontrol"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBY5IQx4L0NDdO4gTNEqtwdptR-fG4zOOE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188125554365:android:68f0c87e3bea34dc10b9d4",
+        "android_client_info": {
+          "package_name": "com.khconcept.khconept"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBY5IQx4L0NDdO4gTNEqtwdptR-fG4zOOE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
